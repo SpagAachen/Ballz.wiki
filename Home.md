@@ -1,5 +1,6 @@
 Welcome to the Ballz wiki!
+
 Pages:
-[Team]
-[Project Goals]
-[Milestones]
+* [[Team]]
+* [[Project Goals]]
+* [[Milestones]]
