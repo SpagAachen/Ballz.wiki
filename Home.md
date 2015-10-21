@@ -4,3 +4,4 @@ Pages:
 * [[Team]]
 * [[Project Goals]]
 * [[Milestones]]
+* [[Buildinformation]]
