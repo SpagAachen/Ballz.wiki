@@ -1,0 +1,1 @@
+![Automatic generated class diagram](https://dl.dropboxusercontent.com/u/60989892/ClassDiagram1.png)
