@@ -5,3 +5,4 @@ Pages:
 * [[Project Goals]]
 * [[Milestones]]
 * [[Buildinformation]]
+* [[ClassDiagram]]
